@@ -15,7 +15,7 @@ console.log("K", kunstencultuur[0])
     <div className="mx-auto mt-8 w-full max-w-[1280px] px-4 text-white max-2xl:max-w-[960px] max-md:mt-4 max-sm:mt-4 max-xsm:px-2">
       <SectionHeader title="Kunst & Cultuur" />
       <div className="mt-2 border-t-2">
-        <div className="mx-auto mt-4 flex w-full max-w-[1280px] flex-col gap-2 text-lg max-xsm:text-base">
+        <div className="mt-4 flex w-full max-w-[1280px] flex-col gap-2 text-lg max-xsm:text-base">
           <p>
             Kunst en cultuur zijn de ziel van een samenleving. Ze weerspiegelen
             onze waarden, tradities en creativiteit. Van schilderijen en
