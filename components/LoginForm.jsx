@@ -136,7 +136,6 @@ const LoginForm = () => {
               className="focus:shadow-outline w-full appearance-none rounded border px-3 py-2 leading-tight shadow focus:outline-none"
               id="email"
               type="email"
-              autoComplete="off"
               placeholder="Enter your email"
               required
               value={email}
@@ -151,7 +150,6 @@ const LoginForm = () => {
               className="focus:shadow-outline w-full appearance-none rounded border px-3 py-2 leading-tight shadow focus:outline-none"
               id="password"
               type="password"
-              autoComplete="off"
               placeholder="Enter password"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
